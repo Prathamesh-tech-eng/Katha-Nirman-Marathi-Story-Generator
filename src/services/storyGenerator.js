@@ -48,7 +48,7 @@ Output rules:
 5. Close with the specified ending mood without introducing new characters in the final paragraph.
 6. Context: Ensure the food, weather, and cultural mannerisms reflect this location
 
-Note : If you are provided a transcript, Strictly change the story characters and tweak the theme a little. 
+Note : If you are provided a transcript, Strictly change the story characters, location, etc and tweak the theme a little. 
 Ensure that the Output is strictly in standard story format, It must not contain Time specifiers from the Transript.
 `;
 
