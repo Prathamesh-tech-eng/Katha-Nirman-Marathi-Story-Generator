@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Katha Story Generator",
+    "slug": "katha-story-generator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "backgroundColor": "#ffffff",
+      "package": "com.rekha333.kathastorygenerator"
+    },
+    "web": {},
+    "plugins": [
+      "expo-asset"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "2e623569-6302-4890-9ff3-1d9fe5940d22"
+      }
+    }
+  }
+}
